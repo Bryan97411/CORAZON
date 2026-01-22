@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corazón Vibrante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NOMBRE -->
+<h1 class="name">
+    <span>Z</span>
+    <span>U</span>
+    <span>L</span>
+    <span>A</span>
+    <span>Y</span>
+</h1>
+
+
+    <!-- CORAZÓN -->
+    <div class="heart">
+        <p>NO DEJES QUE NADA APAGUE EL BRILLO DE TUS OJOS Y LA FELICIDAD DE TU SONRISA</p>
+    </div>
+
+    <!-- BRILLOS -->
+    <div class="sparkles"></div>
+
+    <script>
+        const sparklesContainer = document.querySelector('.sparkles');
+
+        setInterval(() => {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+
+            sparkle.style.left = Math.random() * window.innerWidth + 'px';
+            sparkle.style.animationDuration = (Math.random() * 3 + 3) + 's';
+
+            sparklesContainer.appendChild(sparkle);
+
+            setTimeout(() => {
+                sparkle.remove();
+            }, 6000);
+        }, 200);
+    </script>
+
+</body>
+</html>
